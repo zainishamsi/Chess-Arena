@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Chess.com-inspired Design System */
+
+@layer base {
+  :root {
+    /* Main app colors - dark theme inspired by chess.com */
+    --background: 200 15% 12%;
+    --foreground: 40 20% 95%;
+
+    --card: 200 15% 16%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 200 15% 14%;
+    --popover-foreground: 40 20% 95%;
+
+    --primary: 145 63% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 15% 22%;
+    --secondary-foreground: 40 20% 90%;
+
+    --muted: 200 15% 20%;
+    --muted-foreground: 200 10% 60%;
+
+    --accent: 145 63% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 145 63% 42%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 200 15% 25%;
+    --input: 200 15% 22%;
+    --ring: 145 63% 42%;
+
+    --radius: 0.5rem;
+
+    /* Chess board colors - classic green/cream */
+    --square-light: 50 60% 85%;
+    --square-dark: 115 32% 45%;
+    --board-border: 30 20% 25%;
+    
+    /* Highlight colors */
+    --highlight-selected: 50 100% 50%;
+    --highlight-lastmove: 50 80% 60%;
+    --highlight-check: 0 80% 50%;
+    
+    /* Chess pieces */
+    --piece-white: 40 30% 96%;
+    --piece-black: 200 10% 15%;
+    
+    /* Timer colors */
+    --timer: 200 15% 20%;
+    --timer-foreground: 40 20% 90%;
+    --timer-active: 145 63% 42%;
+    --timer-active-foreground: 0 0% 100%;
+
+    --sidebar-background: 200 15% 14%;
+    --sidebar-foreground: 40 20% 90%;
+    --sidebar-primary: 145 63% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 200 15% 20%;
+    --sidebar-accent-foreground: 40 20% 90%;
+    --sidebar-border: 200 15% 25%;
+    --sidebar-ring: 145 63% 42%;
+  }
+
+  .dark {
+    --background: 200 15% 8%;
+    --foreground: 40 20% 95%;
+
+    --card: 200 15% 12%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 200 15% 10%;
+    --popover-foreground: 40 20% 95%;
+
+    --primary: 145 63% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 15% 18%;
+    --secondary-foreground: 40 20% 90%;
+
+    --muted: 200 15% 15%;
+    --muted-foreground: 200 10% 55%;
+
+    --accent: 145 63% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 15% 20%;
+    --input: 200 15% 18%;
+    --ring: 145 63% 42%;
+
+    --sidebar-background: 200 15% 10%;
+    --sidebar-foreground: 40 20% 90%;
+    --sidebar-primary: 145 63% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 200 15% 15%;
+    --sidebar-accent-foreground: 40 20% 90%;
+    --sidebar-border: 200 15% 20%;
+    --sidebar-ring: 145 63% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .chess-board {
+    @apply grid grid-cols-8;
+  }
+  
+  .chess-square {
+    @apply relative;
+  }
+  
+  .chess-piece {
+    @apply cursor-grab active:cursor-grabbing;
+  }
+}
