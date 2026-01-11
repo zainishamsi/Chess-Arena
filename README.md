@@ -1,5 +1,4 @@
-# Welcome to your Lovable project
-
+Welcome to My Chess Arena
 ## Project info
 
 
